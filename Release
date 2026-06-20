@@ -1,0 +1,18 @@
+Origin: ioscpy
+Label: ioscpy
+Suite: stable
+Version: 1.0
+Codename: ios
+Architectures: iphoneos-arm iphoneos-arm64
+Components: main
+Description: Mirror and control a jailbroken iPhone from macOS over USB.
+MD5Sum:
+ e492c51841b72d0298deb400a608f2a1 1268 Packages
+ 52a77009b25eea953a1b0da628b0d6cb 534 Packages.gz
+ 3c273e1a39b952b8613f25ce8d5af00d 656 Packages.bz2
+ c4d9f2e309663fa085b487e0161fa539 608 Packages.xz
+SHA256:
+ 51d333b2469ea1be26777ae720451a22a9ed33ba5ea6cf72456e1918dcec8fb5 1268 Packages
+ 57206ec5517c80136f5d3f88fb956c66ecdf7f8b94acb17e20634aba3bf309f9 534 Packages.gz
+ 9684be7418e47b2f8a31ac6f73e05f76198d41ccb913922307a0c806cee8c7ec 656 Packages.bz2
+ 2954da87fa053828a685510e1c70b108bb4487bc4eb68ee25759da6987321e81 608 Packages.xz
