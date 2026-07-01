@@ -1,14 +1,14 @@
 Package: com.ioscpy.device
-Version: 0.1.0
+Version: 0.1.5
 Architecture: iphoneos-arm64
 Maintainer: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
 Installed-Size: 584
 Depends: ellekit | mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.ioscpy.device_0.1.0_iphoneos-arm64.deb
-Size: 49644
-MD5sum: 631b488f0bd56e1f637b8fd44d32abd3
-SHA1: ec8c09d9043d05338b7e400d2dea99d5389636cc
-SHA256: c7976f93f1f3c1948ffedff0dbb765d96141a02adc309fde7a0c569191749988
+Filename: debs/com.ioscpy.device_0.1.5_iphoneos-arm64.deb
+Size: 49704
+MD5sum: 9f4483d083558d43a62ec9d39f5404b6
+SHA1: 2bfa75fad29db5c7209cbd6860a7c16c2656f0a1
+SHA256: f7e93ca87736ddfbc763f26f597a1d31e88dba18e7d1153d867b2276b1dbd199
 Section: Tweaks
 Homepage: https://lautarovculic.com
 Description: Mirror and control this device from macOS over USB.
@@ -16,16 +16,16 @@ Author: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
 Name: ioscpy
 
 Package: com.ioscpy.device
-Version: 0.1.0
+Version: 0.1.5
 Architecture: iphoneos-arm
 Maintainer: Lautaro Villarreal Culic' <lautaro@lautarovculic.com>
 Installed-Size: 584
 Depends: ellekit | mobilesubstrate, firmware (>= 14.0)
-Filename: debs/com.ioscpy.device_0.1.0_iphoneos-arm.deb
-Size: 49758
-MD5sum: 1493048261fd79d8de1b153aebf320e6
-SHA1: 846a28cd1b8b5425542c50b3bf8521568dac7676
-SHA256: 98bdcb9fd21133b6d7f4f092e802260f047c06cca31bcd2aee85ca09f6eb577d
+Filename: debs/com.ioscpy.device_0.1.5_iphoneos-arm.deb
+Size: 49522
+MD5sum: ef5cf6d7880f21219718680fd02cbcd9
+SHA1: da0d322a18fd1bdf879bb165ad37dbbd24d5ceca
+SHA256: ed3cc1ebf1e93087669a04f6e6eb234800e8e9b0010cb78344d111cdc2f0d8c8
 Section: Tweaks
 Homepage: https://lautarovculic.com
 Description: Mirror and control this device from macOS over USB.
